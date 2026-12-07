@@ -1,7 +1,7 @@
 <p align="center">
   <img
-    src="assets/assets/Freelancer.com profile cover banner.png"
+    src="assets/Freelancer.com%20profile%20cover%20banner.png"
     width="100%"
     alt="GitHub Profile Banner"
   />
-</p># hamzateha0
+</p>
